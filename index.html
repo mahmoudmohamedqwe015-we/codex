@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>بورتفوليو - أحمد</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">CodeX</div>
+        <div>
+            <img src="../New folder (2)/CodeX.JPG" alt="">
+          <div style="font-weight:800">Ahmed Mohamed Alfkey</div>
+          <div class="muted" style="font-size:13px">مطور واجهات ومواقع</div>
+        </div>
+      </div>
+
+      <nav aria-label="الرئيسية">
+        <a href="#about">من أنا</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+
+      <div class="actions">
+        <div class="top-meta">متاح للعمل · <span style="color:var(--accent);margin-inline-start:6px">Freelance</span></div>
+        <button class="menu-toggle" id="menuBtn" aria-expanded="false">قائمة ☰</button>
+        <button class="btn btn-ghost" id="themeBtn" title="تبديل الوضع">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero card" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">مرحبًا — أنا أحمد، مبرمج واجهات أمامية</h1>
+          <p>أبني مواقع سريعة ومستجيبة مع تجربة مستخدم بسيطة وجميلة. HTML • CSS • JavaScript • Vue (قابل للتوسع)</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact">اطلب خدمة</a>
+            <a class="btn btn-ghost" href="#projects">عرض المشاريع</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid-2" style="margin-top:18px">
+        <section class="card about" id="about" aria-labelledby="about-h">
+          <h3 id="about-h">عنّي</h3>
+          <p>مطور مواقع بخبرة في إنشاء واجهات مستخدم حديثة، أسرّع تحميل الصفحات، وأهتم بتجربة المستخدم. أحب تحويل التصميم إلى صفحات حقيقية ومتوافقة مع جميع الأجهزة.</p>
+
+          <div class="skills" aria-hidden="false" style="margin-top:12px">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive</div>
+            <div class="skill">Vue.js</div>
+          </div>
+
+          <hr style="margin:14px 0;border:0;height:1px;background:rgba(11,17,28,0.04)">
+
+          <h4>الخبرات</h4>
+          <ul style="margin:8px 0 0 0;padding-inline-start:18px;color:var(--muted)">
+            <li>تصميم صفحات هبوط (Landing Pages)</li>
+            <li>متاجر إلكترونية بسيطة</li>
+            <li>أنظمة إدارة محتوى مبسطة</li>
+          </ul>
+        </section>
+
+        <aside class="card" aria-labelledby="contact-h">
+          <h3 id="contact-h">تواصل سريع</h3>
+          <p class="muted">اترك رسالة وسأرد عليك خلال 24-48 ساعة.</p>
+
+          <form id="contactForm" novalidate>
+            <label>
+              الاسم
+              <input type="text" id="name" placeholder="اسمك" required>
+            </label>
+            <label>
+              الإيميل
+              <input type="email" id="email" placeholder="example@mail.com" required>
+            </label>
+            <label>
+              الرسالة
+              <textarea id="message" placeholder="اكتب سؤالك أو تفاصيل الطلب..." required></textarea>
+            </label>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button class="btn btn-primary" type="submit">أرسل الرسالة</button>
+              <div id="formMsg" class="muted" aria-live="polite"></div>
+            </div>
+          </form>
+
+          <hr style="margin:14px 0;border:0;height:1px;background:rgba(11,17,28,0.04)">
+
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <div class="muted"><strong>البريد:</strong> ahmed@example.com</div>
+            <div class="muted"><strong>المدينة:</strong> القاهرة، مصر</div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="projects" style="margin-top:18px">
+        <h3>المشاريع</h3>
+        <div class="projects-grid">
+          <article class="project card">
+            <h4>متجر إلكتروني بسيط</h4>
+            <p>HTML/CSS/JS — صفحة منتجات ودفع تجريبي.</p>
+            <div class="row">
+              <small class="muted">2025</small>
+              <div>
+                <button class="btn" onclick="openDemo('https://example.com')">مشاهدة</button>
+                <button class="btn" onclick="copyText('https://example.com')">نسخ رابط</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card">
+            <h4>صفحة هبوط لواجهة تطبيق</h4>
+            <p>تصميم ترويجي، responsive، وتحويل CTA.</p>
+            <div class="row">
+              <small class="muted">2024</small>
+              <div>
+                <button class="btn" onclick="openDemo('#')">مشاهدة</button>
+                <button class="btn" onclick="copyText('#')">نسخ رابط</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card">
+            <h4>لوحة تحكم بسيطة</h4>
+            <p>واجهة تفاعلية مع جداول وإحصائيات.</p>
+            <div class="row">
+              <small class="muted">2024</small>
+              <div>
+                <button class="btn" onclick="openDemo('#')">مشاهدة</button>
+                <button class="btn" onclick="copyText('#')">نسخ رابط</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card">
+            <h4>أدوات صغيرة (Widgets)</h4>
+            <p>مجموعات أدوات قابلة للإعادة للاستخدام.</p>
+            <div class="row">
+              <small class="muted">2023</small>
+              <div>
+                <button class="btn" onclick="openDemo('#')">مشاهدة</button>
+                <button class="btn" onclick="copyText('#')">نسخ رابط</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> أحمد الفقي — جميع الحقوق محفوظة
+    </footer>
+  </div>
+
+  <!-- mobile drawer -->
+  <div class="drawer" id="drawer">
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <strong>القائمة</strong>
+        <button onclick="closeDrawer()" style="background:transparent;border:0;font-weight:700;cursor:pointer">✕</button>
+      </div>
+      <a href="#about" onclick="closeDrawer()">من أنا</a>
+      <a href="#projects" onclick="closeDrawer()">المشاريع</a>
+      <a href="#contact" onclick="closeDrawer()">تواصل</a>
+    </div>
+  </div>
+
+  <script src="java.js"></script>
+</body>
+</html>
